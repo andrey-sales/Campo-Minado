@@ -2,9 +2,7 @@
 
 ![Campo Minado](CampoMinado.Blazor.GL/wwwroot/thumbnail.png)
 
-Campo Minado para jogar no navegador, no celular e no desktop. Nasceu como um projeto em XNA (2013) e foi reescrito em C# com [KNI](https://github.com/kniEngine/kni), compatível com a API do MonoGame/XNA e com suporte a **web (WebAssembly + WebGL)** e **desktop**.
-
-**Jogue em [andrey-sales.github.io/Campo-Minado](https://andrey-sales.github.io/Campo-Minado/)**
+Campo Minado para jogar no navegador, no celular e no desktop. Nasceu como um projeto em XNA (2013).
 
 ## Recursos
 
